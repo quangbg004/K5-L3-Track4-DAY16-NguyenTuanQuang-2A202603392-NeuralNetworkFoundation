@@ -2,8 +2,6 @@
 
 **Mã số:** 2A202603392   **Seed (in từ set_student):** 1290045211
 
-> Bản đang làm. Các số liệu dưới đây lấy từ các lượt đã chạy và ô chẩn đoán đã chạy.
-
 ## 0. Kết quả
 
 Accuracy val của bản nộp **91,21%**. Macro-F1 **89,08%**. Có **16** lượt trong `runs.csv`.
