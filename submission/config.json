@@ -26,7 +26,7 @@
   },
   "in_dim": 1812,
   "n_classes": 43,
-  "torch": "2.15.0+cpu",
+  "torch": "2.8.0+cpu",
   "labkit": "1.1.0",
   "tag": "final"
 }
