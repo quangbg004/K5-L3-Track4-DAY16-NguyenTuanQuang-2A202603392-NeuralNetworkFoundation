@@ -62,4 +62,4 @@ Các phép so sánh dùng cùng một seed. Mức cải thiện của J và L ch
 
 ## 5. Nếu có thêm 30 phút, tôi sẽ thử gì và dự đoán kết quả
 
-*[Ghi một thay đổi, lượt tham chiếu và dự đoán val kèm lý do.]*
+Tôi sẽ lấy G làm mốc và chỉ bật `dropout=0.2`. Tôi dự đoán đạt **91,5% val** vì dropout có thể giảm overfit.
